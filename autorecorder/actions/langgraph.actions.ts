@@ -577,8 +577,7 @@ async function waitForQuiet(page: Page, quietMs: number, maxMs: number): Promise
     await sleep(1000);
   }
 }
-// #34: on 1.85.0 the renderer fails with "A2UI render error: Cannot read properties of undefined
-// (reading 'map')"; older runs showed "Unable to display Card ...". Either one is
+// A failing render shows "A2UI render error: ..." or "Unable to display ..."; either one is
 // the failure.
 const UNABLE_RE = /Unable to display|A2UI render error/i;
 
@@ -648,7 +647,7 @@ const openGenUiTake: PageActionHandler = async (page, config, _root, ctx) => {
 export const runOpenGenUiAction: PageActionHandler = openGenUiTake;
 
 // ---------------------------------------------------------------------------------------------
-// Render agent state in your app (#1): the doc's page (provider with no agent, Canvas calls
+// Render agent state in your app (FINDINGS.md #22): the doc's page (provider with no agent, Canvas calls
 // useAgent() with no id) crashes with "useAgent: Agent 'default' not found after runtime sync".
 // Then the harness copy (agent="sample_agent") shows the canvas working.
 // ---------------------------------------------------------------------------------------------

@@ -3,7 +3,19 @@
  "ui": "react",
  "repo": "copilotkit-langgraph-python-react",
  "docBase": "https://docs.copilotkit.ai/langgraph-python/",
- "versions": {},
+ "versions": {
+  "@copilotkit/react-core": "1.90.2",
+  "@copilotkit/runtime": "1.90.2",
+  "@ag-ui/client": "1.0.2",
+  "next": "16.4.5",
+  "react": "19.3.0",
+  "langgraph": "1.2.24",
+  "langgraph-cli": "0.4.44",
+  "langchain": "1.5.2",
+  "langchain-openai": "1.8.5",
+  "copilotkit": "0.1.97",
+  "ag-ui-langgraph": "0.1.0"
+ },
  "testedContext": {
   "os": "Microsoft Windows 11 Pro",
   "packageManager": "npm 11 (Node 26.7.0)"

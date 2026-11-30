@@ -27,7 +27,7 @@ Statuses in `assignment.json` marked `"probed": false` are not yet confirmed by 
 
 ## Minor notes
 
-- **#1** Quickstart (LangSmith tab, Python): the start step runs `npx @langchain/langgraph-cli dev --port 8123 --no-browser`, which prints "Launching Python server from @langchain/langgraph-cli is experimental. Please use the `langgraph-cli` package from PyPi instead." (locally it then hung at "Downloading uv"); the Python `langgraph-cli[inmem]` install is never named. The harness runs the Python CLI's `langgraph dev`.
+- **#1** Quickstart (LangSmith tab, Python): the start step runs `npx @langchain/langgraph-cli dev --port 8123 --no-browser`, which prints "Launching Python server from @langchain/langgraph-cli is experimental. Please use the `langgraph-cli` package from PyPi instead."; the Python `langgraph-cli[inmem]` install is never named. The harness runs the Python CLI's `langgraph dev`.
 - **#2** `CopilotKitProvider`'s `Date.now()` triggers the Next.js unstable-value issue on every route (badge hidden, `devIndicators: false`).
 - **#3** Reasoning / Reasoning Messages: the Code-tab `reasoning_agent.py` imports `deepagents` (no install step) and `src.agents._header_forwarding_middleware` (never shown).
 - **#4** Sub-agents: `subagents.py` imports `src.agents._header_forwarding_middleware`, never shown (`ModuleNotFoundError: No module named 'src'`); a no-op stand-in runs it.
@@ -48,11 +48,11 @@ Statuses in `assignment.json` marked `"probed": false` are not yet confirmed by 
 - **#18** Dynamic Schema A2UI: `page.tsx` points at `/api/copilotkit-declarative-gen-ui`, a route the page never shows (the Code tab's route is an `/api/copilotkit` one); `chat.tsx` and `_components` are not shown.
 - **#19** Fixed Schema A2UI: the runtime snippet uses an undefined `agent`; `chat.tsx` and the Card / Badge / Button / Separator components are left to the reader.
 - **#20** A2UI Advanced: the progress snippet has no catalog or `a2ui` runtime block, so on its own nothing renders.
-- **#21** Shared State: only the `create_agent(...)` call is shown; `set_notes`, `PreferencesInjectorMiddleware`, `AgentState` and the imports are not.
+- **#21** Shared State: only the `create_agent(...)` call is shown; `set_notes`, `PreferencesInjectorMiddleware`, `AgentState` and the imports are not defined on any page.
 - **#22** Render agent state in your app: `useAgent()` with no id and the provider default to the `default` agent; the quickstart registers `sample_agent` (`agent="sample_agent"` on the provider fixes it).
 - **#23** Pausing the Agent for Input / Headless Interrupts: `page.tsx` imports `./suggestions`, `../_shared/interrupt-fallback-slots` and `_components` that are never shown.
 - **#24** Governed Action Approval UI: no agent, provider or page is given; `deliver_email` is left to the reader.
-- **#25** WebMCP: `searchOrders` is called but never defined.
+- **#25** WebMCP: `searchOrders` is called but never defined, and the quickstart's agent never binds frontend tools, so the tool is only called with a tool-aware agent (the Frontend Tools page's `CopilotKitMiddleware` agent).
 - **#26** Readables ("Custom graph"): `class AgentState(CopilotKitState):` has only a comment as its body (`IndentationError` as published) and no graph is built around `chat_node`.
 - **#27** Guardrails & DLP: `tools=[...]` raises `ValueError` as published; `screen_input`, `redact_sensitive`, `tool_call_allowed` are left to the reader.
 - **#28** Subgraphs: the page's only snippet is one `useAgent` call; its Demo/Code view shows the Sub-agents demo, not a subgraph example.
