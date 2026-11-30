@@ -20,15 +20,15 @@ Every clip is watched by a person before it is uploaded. Never review, score or 
 
 - Ports (never 3000 / 8000):
   - **3150**: frontend (Next.js; Copilot Runtime at /api/copilotkit)
-  - **8151**: quickstart agent
-  - **8152**: page agents group A
-  - **8153**: page agents group B
-  - **8154**: page agents group C
+  - **8151**: quickstart agent (backend/main.py, FastAPI tab)
+  - **8152**: page agents group A (backend/a, langgraph dev; also the quickstart LangSmith-tab sample_agent)
+  - **8153**: page agents group B (backend/b, langgraph dev)
+  - **8154**: page agents group C (backend/c, langgraph dev)
 - Keys: `OPENAI_API_KEY`, `CPK_INTELLIGENCE_API_KEY`. Names in `.env.example`; values in gitignored env files locally and GitHub secrets in CI. Never print or commit them.
 - Guide pages' agent names are registered in `frontend/harness/agents-{a,b,c}.ts` (no doc step registers them).
-- Env files: `backend/.env` (`OPENAI_API_KEY`), `frontend/.env.local` (`AGENT_URL`).
 - `npm run dev` never type-checks: TS errors are build-only findings.
-- The doc's port 8000 is overridden with `--port` and its own `AGENT_URL`.
+- Env files: `backend/.env` (`OPENAI_API_KEY`), `frontend/.env.local` (`LANGGRAPH_DEPLOYMENT_URL`, `CPK_INTELLIGENCE_API_KEY`, `OPENAI_TRANSCRIPTION_API_KEY`).
+- The doc's ports 8000 / 8123 are overridden with `--port` and its own `LANGGRAPH_DEPLOYMENT_URL`.
 - Start everything: `bash start-all.sh`. Recorder: `autorecorder/` (`npm run record -- --pages=<id>`, `doctor`); `autorecorder/core/` is generated, never edited here.
 - `assignment.json` is the single record per page: status, findings, and for a working page its clip.
 
