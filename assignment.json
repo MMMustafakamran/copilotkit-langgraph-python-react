@@ -20,7 +20,8 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "prebuilt-chat",
@@ -33,7 +34,8 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "prebuilt-sidebar",
@@ -46,7 +48,8 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "prebuilt-popup",
@@ -59,7 +62,8 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "chat-controls",
@@ -72,7 +76,8 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "css",
@@ -85,7 +90,8 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "slots",
@@ -98,7 +104,8 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "markdown",
@@ -111,7 +118,8 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "headless-ui",
@@ -124,7 +132,8 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "reasoning-messages",
@@ -137,7 +146,8 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "multimodal",
@@ -150,7 +160,8 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "voice",
@@ -163,7 +174,8 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "reasoning",
@@ -176,7 +188,8 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "prebuilt-components-copilot-threads-drawer",
@@ -189,7 +202,8 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "headless-threads",
@@ -202,7 +216,8 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "frontend-tools",
@@ -215,7 +230,8 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "tool-based",
@@ -228,7 +244,8 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "tool-rendering",
@@ -241,7 +258,8 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "state-rendering",
@@ -254,7 +272,8 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "components",
@@ -267,7 +286,8 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "components-surfaces",
@@ -277,10 +297,15 @@
    "child": true,
    "docPath": "generative-ui/components/surfaces",
    "reachable": "sidebar",
-   "status": "✅",
-   "findings": [],
-   "notes": [],
-   "links": []
+   "status": "⚠️",
+   "findings": [
+    16
+   ],
+   "notes": [
+    "Issue: the page never defines the Product / ProductRow components the surface renders; they have to be written by hand."
+   ],
+   "links": [],
+   "probed": false
   },
   {
    "id": "components-catalogs",
@@ -293,7 +318,8 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "components-standard-catalog",
@@ -306,7 +332,8 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "components-state-actions",
@@ -319,7 +346,8 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "components-theming",
@@ -329,10 +357,15 @@
    "child": true,
    "docPath": "generative-ui/components/theming",
    "reachable": "sidebar",
-   "status": "✅",
-   "findings": [],
-   "notes": [],
-   "links": []
+   "status": "❌",
+   "findings": [
+    33
+   ],
+   "notes": [
+    "Issue: the theme option is passed, but the components keep their default colors and font."
+   ],
+   "links": [],
+   "probed": false
   },
   {
    "id": "components-transports",
@@ -345,7 +378,8 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "components-markdown-mode",
@@ -358,7 +392,8 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "components-from-a2ui",
@@ -371,7 +406,8 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "a2ui",
@@ -384,7 +420,8 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "a2ui-dynamic",
@@ -397,7 +434,8 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "a2ui-fixed",
@@ -410,7 +448,8 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "json-render",
@@ -423,7 +462,8 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "hashbrown",
@@ -436,7 +476,8 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "mcp-apps",
@@ -449,7 +490,8 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "open-generative-ui",
@@ -459,10 +501,15 @@
    "child": true,
    "docPath": "generative-ui/open-generative-ui",
    "reachable": "sidebar",
-   "status": "✅",
-   "findings": [],
-   "notes": [],
-   "links": []
+   "status": "⚠️",
+   "findings": [
+    34
+   ],
+   "notes": [
+    "Issue: the generated UI shows, but runs can end with \"Runner connection dropped\"."
+   ],
+   "links": [],
+   "probed": false
   },
   {
    "id": "shared-state",
@@ -475,7 +522,8 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "rendering-in-app",
@@ -488,7 +536,8 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "state-streaming",
@@ -501,7 +550,8 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "agent-readonly",
@@ -514,7 +564,8 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "human-in-the-loop",
@@ -527,7 +578,8 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "use-interrupt",
@@ -540,7 +592,8 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "headless-interrupts",
@@ -553,7 +606,8 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "governed-actions",
@@ -566,7 +620,8 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "webmcp",
@@ -579,7 +634,8 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "agent-app-context",
@@ -592,7 +648,8 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "configurable",
@@ -602,12 +659,15 @@
    "child": true,
    "docPath": "configurable",
    "reachable": "sidebar",
-   "status": "N/A",
-   "findings": [],
-   "notes": [
-    "Note: guidance page, Python fragments only; per-request wiring is on the Authentication page (Backend)."
+   "status": "❌",
+   "findings": [
+    29
    ],
-   "links": []
+   "notes": [
+    "Issue: Python fragments only (undefined graph / AgentState), no endpoint wiring and no frontend code."
+   ],
+   "links": [],
+   "probed": false
   },
   {
    "id": "subgraphs",
@@ -617,12 +677,13 @@
    "child": true,
    "docPath": "subgraphs",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "✅",
    "findings": [],
    "notes": [
-    "Note: no runnable subgraph code on the page (one useAgent snippet; its Demo/Code view shows the Sub-agents demo)."
+    "Note: the page has one useAgent snippet; its Demo/Code view is the Sub-agents demo, which is what gets filmed."
    ],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "guardrails",
@@ -635,7 +696,8 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "subagents",
@@ -648,7 +710,8 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "programmatic-control",
@@ -663,7 +726,8 @@
    "notes": [
     "Linked from custom-look-and-feel/headless-ui."
    ],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "agent-config",
@@ -678,7 +742,8 @@
    "notes": [
     "Linked from shared-state and configurable."
    ],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "a2ui-styling",
@@ -693,7 +758,8 @@
    "notes": [
     "Linked from generative-ui/a2ui."
    ],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "a2ui-advanced",
@@ -708,7 +774,8 @@
    "notes": [
     "Linked from generative-ui/a2ui/fixed-schema."
    ],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "inspector",
@@ -722,7 +789,8 @@
    "findings": [],
    "notes": [],
    "links": [],
-   "excluded": "Backend section of the docs sidebar: out of scope (QA-RULES §9)"
+   "excluded": "Backend section of the docs sidebar: out of scope (QA-RULES §9)",
+   "probed": false
   }
  ]
 }

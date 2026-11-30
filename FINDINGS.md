@@ -6,7 +6,24 @@ Stack: `@copilotkit/react-core` 1.90.2, `@copilotkit/runtime` 1.90.2, `@ag-ui/cl
 
 ## Dev blockers
 
-None confirmed yet.
+Statuses in `assignment.json` marked `"probed": false` are not yet confirmed by a probe run.
+
+### [Configurable](https://docs.copilotkit.ai/langgraph-python/configurable)
+
+**#29** No runnable setup: the page gives Python fragments only and no frontend code.
+- **Doc:** `def build_agent(tenant_id: str) -> LangGraphAGUIAgent: return LangGraphAGUIAgent(name="sample_agent", ..., graph=graph, config={"configurable": {"tenant_id": tenant_id}, ...})` and `async def agent_node(state: AgentState, config: RunnableConfig): tenant_id = config["configurable"]["tenant_id"]`.
+- **Result:** `graph` and `AgentState` are never defined, nothing mounts `build_agent` on an endpoint or says where `tenant_id` comes from per request (that part is on the Authentication page, Backend section), and there is no frontend step; a reader has to guess the rest.
+
+### [Theming](https://docs.copilotkit.ai/langgraph-python/generative-ui/components/theming)
+
+**#33** The theme does not reach the rendered components.
+- **Doc:** "Every color, radius, shadow, and font of the standard components is a CSS variable. Set the variables with the theme option" (`"--a2ui-color-accent": "#d97706"`, `"--a2ui-font-family": "Inter, sans-serif"`).
+- **Result:** the components render with their default accent color and font; the theme is not applied.
+
+### [Open Generative UI](https://docs.copilotkit.ai/langgraph-python/generative-ui/open-generative-ui) (⚠️)
+
+**#34** The generated UI streams in, but runs can end with the error "Runner connection dropped".
+- **Doc:** "Let agents generate fully interactive HTML/CSS/JS UIs that stream live into the chat."
 
 ## Minor notes
 
@@ -25,7 +42,8 @@ None confirmed yet.
 - **#13** Slots / Headless UI / Components as Tools / Tool Call Rendering: demo helpers (`slot-marker`, `suggestions`, `pie-chart`, `stock-card`, `d20-card`, catch-all renderers, `_shared/parse-json-result`, chat parts) are imported but never shown.
 - **#14** Open Generative UI: `VISUALIZATION_DESIGN_SKILL` (`./design-skill`) is used but never defined.
 - **#15** Components and surfaces / Markdown mode: for a LangGraph Python agent the page only says "add CopilotKitMiddleware"; no agent code is given (the Frontend Tools agent is used).
-- **#16** Surfaces: `Product` / `ProductRow` are never defined. State and actions: `Cart` is never defined and `shopUI` is split over several blocks.
+- **#16** Surfaces (⚠️): `Product` / `ProductRow`, the catalog components the surface renders, are never defined; they have to be written by hand.
+- **#32** State and actions: `Cart` is never defined and `shopUI` is split over several blocks.
 - **#17** Adopt from A2UI: the `Airport` and `Arrow` renderers are never shown.
 - **#18** Dynamic Schema A2UI: `page.tsx` points at `/api/copilotkit-declarative-gen-ui`, a route the page never shows (the Code tab's route is an `/api/copilotkit` one); `chat.tsx` and `_components` are not shown.
 - **#19** Fixed Schema A2UI: the runtime snippet uses an undefined `agent`; `chat.tsx` and the Card / Badge / Button / Separator components are left to the reader.
@@ -37,8 +55,7 @@ None confirmed yet.
 - **#25** WebMCP: `searchOrders` is called but never defined.
 - **#26** Readables ("Custom graph"): `class AgentState(CopilotKitState):` has only a comment as its body (`IndentationError` as published) and no graph is built around `chat_node`.
 - **#27** Guardrails & DLP: `tools=[...]` raises `ValueError` as published; `screen_input`, `redact_sensitive`, `tool_call_allowed` are left to the reader.
-- **#28** Subgraphs: no subgraph code on the page (one `useAgent` snippet); its Demo/Code view shows the Sub-agents demo.
-- **#29** Configurable: Python fragments only (`build_agent` uses undefined `graph` / `AgentState`); the per-request wiring is on the Authentication page (Backend section).
+- **#28** Subgraphs: the page's only snippet is one `useAgent` call; its Demo/Code view shows the Sub-agents demo, not a subgraph example.
 
 ## Build-only
 

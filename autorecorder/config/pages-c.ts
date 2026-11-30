@@ -112,4 +112,14 @@ export const PAGES_C = [
     prompt: 'Write a short blog post about why cats are great.',
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
+  {
+    // The Subgraphs page's own snippet is one useAgent call; its Demo/Code view is the Sub-agents demo
+    // (subagents.py, page.tsx, delegation-log.tsx), so the take films that demo.
+    id: 'subgraphs', name: 'Agent Capabilities - Subgraphs', videoName: 'Subgraphs',
+    docPath: 'subgraphs', route: 'subagents',
+    ideFile: 'frontend/app/subagents/page.tsx', startLine: 1, endLine: 107,
+    extraTabs: [{ filePath: 'backend/c/subagents.py', startLine: 1, endLine: 248 }],
+    prompt: 'Write a short blog post about why cats are great.',
+    timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
+  },
 ];
