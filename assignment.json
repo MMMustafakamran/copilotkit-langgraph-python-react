@@ -4,15 +4,15 @@
  "repo": "copilotkit-langgraph-python-react",
  "docBase": "https://docs.copilotkit.ai/langgraph-python/",
  "versions": {
-  "@copilotkit/react-core": "1.90.2",
-  "@copilotkit/runtime": "1.90.2",
-  "@ag-ui/client": "1.0.2",
+  "@copilotkit/react-core": "1.91.0",
+  "@copilotkit/runtime": "1.91.0",
+  "@ag-ui/client": "1.0.5",
   "next": "16.4.5",
   "react": "19.3.0",
-  "langgraph": "1.2.24",
-  "langgraph-cli": "0.4.44",
+  "langgraph": "1.2.25",
+  "langgraph-cli": "0.4.45",
   "langchain": "1.5.2",
-  "langchain-openai": "1.8.5",
+  "langchain-openai": "1.8.6",
   "copilotkit": "0.1.97",
   "ag-ui-langgraph": "0.1.0"
  },
@@ -57,7 +57,13 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": [],
+   "links": [
+    {
+     "clip": "LGP-react-03-PrebuiltChat",
+     "loom": null,
+     "filmed": "2026-12-04"
+    }
+   ],
    "probed": false
   },
   {
@@ -508,12 +514,10 @@
    "child": true,
    "docPath": "generative-ui/components/theming",
    "reachable": "sidebar",
-   "status": "❌",
-   "findings": [
-    33
-   ],
+   "status": "✅",
+   "findings": [],
    "notes": [
-    "Issue: the theme option is passed, but the components keep their default colors and font."
+    "Now working since 2026-12-04 (CopilotKit 1.91.0): the theme is applied; probe passed twice (CI runs 47286798154, 47290036690). Finding #33 closed."
    ],
    "links": [],
    "probed": false

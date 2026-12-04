@@ -2,7 +2,7 @@
 
 Open doc defects for https://docs.copilotkit.ai/langgraph-python (React pages), found by following each page verbatim in this harness.
 
-Stack: `@copilotkit/react-core` 1.90.2, `@copilotkit/runtime` 1.90.2, `@ag-ui/client` 1.0.2 as the doc pins it (1.0.5 nested under `@copilotkit/*`), Next.js 16.4.5, React 19.3.0 · `langgraph` 1.2.24, `langgraph-cli` 0.4.44 (`langgraph-api` 0.19.1), `langchain` 1.5.2, `langchain-openai` 1.8.5, `copilotkit` 0.1.97, `ag-ui-langgraph` 0.1.0, `deepagents` 0.7.43 · Node 26.7.0, npm 11, Python 3.13 (uv) · Microsoft Windows 11 Pro · docs snapshot 2026-11-30. CI installs npm `latest` CopilotKit / AG-UI each run (`VERSIONS.md`).
+Stack: `@copilotkit/react-core` 1.91.0, `@copilotkit/runtime` 1.91.0, `@ag-ui/client` 1.0.5 (the doc pins 1.0.2), Next.js 16.4.5, React 19.3.0 · `langgraph` 1.2.25, `langgraph-cli` 0.4.45 (`langgraph-api` 0.19.3), `langchain` 1.5.2, `langchain-openai` 1.8.6, `copilotkit` 0.1.97, `ag-ui-langgraph` 0.1.0, `deepagents` 0.7.44 · Node 26.7.0, npm 11, Python 3.13 (uv) · Microsoft Windows 11 Pro · docs snapshot 2026-12-04. CI installs npm `latest` CopilotKit / AG-UI each run (`VERSIONS.md`).
 
 ## Dev blockers
 
@@ -13,12 +13,6 @@ Statuses in `assignment.json` marked `"probed": false` are not yet confirmed by 
 **#29** No runnable setup: the page gives Python fragments only and no frontend code.
 - **Doc:** `def build_agent(tenant_id: str) -> LangGraphAGUIAgent: return LangGraphAGUIAgent(name="sample_agent", ..., graph=graph, config={"configurable": {"tenant_id": tenant_id}, ...})` and `async def agent_node(state: AgentState, config: RunnableConfig): tenant_id = config["configurable"]["tenant_id"]`.
 - **Result:** `graph` and `AgentState` are never defined, nothing mounts `build_agent` on an endpoint or says where `tenant_id` comes from per request (that part is on the Authentication page, Backend section), and there is no frontend step; a reader has to guess the rest.
-
-### [Theming](https://docs.copilotkit.ai/langgraph-python/generative-ui/components/theming)
-
-**#33** The theme does not reach the rendered components.
-- **Doc:** "Every color, radius, shadow, and font of the standard components is a CSS variable. Set the variables with the theme option" (`"--a2ui-color-accent": "#d97706"`, `"--a2ui-font-family": "Inter, sans-serif"`).
-- **Result:** the components render with their default accent color and font; the theme is not applied.
 
 ### [Open Generative UI](https://docs.copilotkit.ai/langgraph-python/generative-ui/open-generative-ui) (⚠️)
 
