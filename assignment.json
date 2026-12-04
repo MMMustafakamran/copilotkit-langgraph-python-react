@@ -32,7 +32,18 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": [],
+   "links": [
+    {
+     "clip": "LGP-react-01-Quickstart",
+     "loom": null,
+     "filmed": "2026-12-03"
+    },
+    {
+     "clip": "LGP-react-02-QuickstartFastAPI",
+     "loom": null,
+     "filmed": "2026-12-03"
+    }
+   ],
    "probed": false
   },
   {
@@ -60,7 +71,13 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": [],
+   "links": [
+    {
+     "clip": "LGP-react-04-PrebuiltSidebar",
+     "loom": null,
+     "filmed": "2026-12-03"
+    }
+   ],
    "probed": false
   },
   {
@@ -74,7 +91,13 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": [],
+   "links": [
+    {
+     "clip": "LGP-react-05-PrebuiltPopup",
+     "loom": null,
+     "filmed": "2026-12-03"
+    }
+   ],
    "probed": false
   },
   {
@@ -88,7 +111,13 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": [],
+   "links": [
+    {
+     "clip": "LGP-react-06-ChatControls",
+     "loom": null,
+     "filmed": "2026-12-03"
+    }
+   ],
    "probed": false
   },
   {
@@ -102,7 +131,13 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": [],
+   "links": [
+    {
+     "clip": "LGP-react-08-CSS",
+     "loom": null,
+     "filmed": "2026-12-03"
+    }
+   ],
    "probed": false
   },
   {
@@ -116,7 +151,13 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": [],
+   "links": [
+    {
+     "clip": "LGP-react-09-Slots",
+     "loom": null,
+     "filmed": "2026-12-03"
+    }
+   ],
    "probed": false
   },
   {
@@ -130,7 +171,13 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": [],
+   "links": [
+    {
+     "clip": "LGP-react-10-Markdown",
+     "loom": null,
+     "filmed": "2026-12-03"
+    }
+   ],
    "probed": false
   },
   {
@@ -144,7 +191,13 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": [],
+   "links": [
+    {
+     "clip": "LGP-react-11-HeadlessUI",
+     "loom": null,
+     "filmed": "2026-12-03"
+    }
+   ],
    "probed": false
   },
   {
@@ -158,7 +211,13 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": [],
+   "links": [
+    {
+     "clip": "LGP-react-12-ReasoningMessages",
+     "loom": null,
+     "filmed": "2026-12-03"
+    }
+   ],
    "probed": false
   },
   {
@@ -172,7 +231,13 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": [],
+   "links": [
+    {
+     "clip": "LGP-react-14-Multimodal",
+     "loom": null,
+     "filmed": "2026-12-03"
+    }
+   ],
    "probed": false
   },
   {
@@ -186,7 +251,13 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": [],
+   "links": [
+    {
+     "clip": "LGP-react-15-Voice",
+     "loom": null,
+     "filmed": "2026-12-03"
+    }
+   ],
    "probed": false
   },
   {
@@ -200,7 +271,13 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": [],
+   "links": [
+    {
+     "clip": "LGP-react-13-Reasoning",
+     "loom": null,
+     "filmed": "2026-12-03"
+    }
+   ],
    "probed": false
   },
   {
@@ -214,7 +291,13 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": [],
+   "links": [
+    {
+     "clip": "LGP-react-16-ThreadsDrawer",
+     "loom": null,
+     "filmed": "2026-12-03"
+    }
+   ],
    "probed": false
   },
   {
@@ -228,7 +311,13 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": [],
+   "links": [
+    {
+     "clip": "LGP-react-17-HeadlessThreads",
+     "loom": null,
+     "filmed": "2026-12-03"
+    }
+   ],
    "probed": false
   },
   {
@@ -242,7 +331,13 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": [],
+   "links": [
+    {
+     "clip": "LGP-react-18-FrontendTools",
+     "loom": null,
+     "filmed": "2026-12-03"
+    }
+   ],
    "probed": false
   },
   {
@@ -256,7 +351,13 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": [],
+   "links": [
+    {
+     "clip": "LGP-react-20-ComponentsAsTools",
+     "loom": null,
+     "filmed": "2026-12-03"
+    }
+   ],
    "probed": false
   },
   {
@@ -270,7 +371,23 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": [],
+   "links": [
+    {
+     "clip": "LGP-react-21-ToolRendering",
+     "loom": null,
+     "filmed": "2026-12-03"
+    },
+    {
+     "clip": "LGP-react-22-ToolRenderingDefault",
+     "loom": null,
+     "filmed": "2026-12-03"
+    },
+    {
+     "clip": "LGP-react-23-ToolRenderingCustom",
+     "loom": null,
+     "filmed": "2026-12-03"
+    }
+   ],
    "probed": false
   },
   {
@@ -298,7 +415,13 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": [],
+   "links": [
+    {
+     "clip": "LGP-react-30-Components",
+     "loom": null,
+     "filmed": "2026-12-03"
+    }
+   ],
    "probed": false
   },
   {
@@ -330,7 +453,13 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": [],
+   "links": [
+    {
+     "clip": "LGP-react-32-ComponentsCatalogs",
+     "loom": null,
+     "filmed": "2026-12-03"
+    }
+   ],
    "probed": false
   },
   {
@@ -344,7 +473,13 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": [],
+   "links": [
+    {
+     "clip": "LGP-react-33-ComponentsStandardCatalog",
+     "loom": null,
+     "filmed": "2026-12-03"
+    }
+   ],
    "probed": false
   },
   {
@@ -355,11 +490,15 @@
    "child": true,
    "docPath": "generative-ui/components/state-and-actions",
    "reachable": "sidebar",
-   "status": "✅",
-   "findings": [],
-   "notes": [],
+   "status": "❌",
+   "findings": [
+    40
+   ],
+   "notes": [
+    "Issue: Nothing renders: no renderer is registered for the render_ui tool. Broke with CopilotKit 1.91.0 (✅ on 1.90.2; lockfile rerun not possible yet, the committed lockfile is out of sync)."
+   ],
    "links": [],
-   "probed": false
+   "probed": true
   },
   {
    "id": "components-theming",
@@ -390,7 +529,13 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": [],
+   "links": [
+    {
+     "clip": "LGP-react-36-ComponentsTransports",
+     "loom": null,
+     "filmed": "2026-12-03"
+    }
+   ],
    "probed": false
   },
   {
@@ -404,7 +549,13 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": [],
+   "links": [
+    {
+     "clip": "LGP-react-37-ComponentsMarkdownMode",
+     "loom": null,
+     "filmed": "2026-12-03"
+    }
+   ],
    "probed": false
   },
   {
@@ -418,7 +569,13 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": [],
+   "links": [
+    {
+     "clip": "LGP-react-38-ComponentsFromA2UI",
+     "loom": null,
+     "filmed": "2026-12-03"
+    }
+   ],
    "probed": false
   },
   {
@@ -429,11 +586,15 @@
    "child": true,
    "docPath": "generative-ui/a2ui",
    "reachable": "sidebar",
-   "status": "✅",
-   "findings": [],
-   "notes": [],
+   "status": "❌",
+   "findings": [
+    35
+   ],
+   "notes": [
+    "Issue: No A2UI surface renders after the agent run. Broke with CopilotKit 1.91.0 (✅ on 1.90.2; lockfile rerun not possible yet, the committed lockfile is out of sync)."
+   ],
    "links": [],
-   "probed": false
+   "probed": true
   },
   {
    "id": "a2ui-dynamic",
@@ -443,11 +604,15 @@
    "child": true,
    "docPath": "generative-ui/a2ui/dynamic-schema",
    "reachable": "sidebar",
-   "status": "✅",
-   "findings": [],
-   "notes": [],
+   "status": "❌",
+   "findings": [
+    36
+   ],
+   "notes": [
+    "Issue: No A2UI surface renders after the agent run. Broke with CopilotKit 1.91.0 (✅ on 1.90.2; lockfile rerun not possible yet, the committed lockfile is out of sync)."
+   ],
    "links": [],
-   "probed": false
+   "probed": true
   },
   {
    "id": "a2ui-fixed",
@@ -457,11 +622,15 @@
    "child": true,
    "docPath": "generative-ui/a2ui/fixed-schema",
    "reachable": "sidebar",
-   "status": "✅",
-   "findings": [],
-   "notes": [],
+   "status": "❌",
+   "findings": [
+    37
+   ],
+   "notes": [
+    "Issue: The flight card renders without its data (no airports). Broke with CopilotKit 1.91.0 (✅ on 1.90.2; lockfile rerun not possible yet, the committed lockfile is out of sync)."
+   ],
    "links": [],
-   "probed": false
+   "probed": true
   },
   {
    "id": "json-render",
@@ -474,7 +643,13 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": [],
+   "links": [
+    {
+     "clip": "LGP-react-25-JsonRender",
+     "loom": null,
+     "filmed": "2026-12-03"
+    }
+   ],
    "probed": false
   },
   {
@@ -488,7 +663,13 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": [],
+   "links": [
+    {
+     "clip": "LGP-react-26-Hashbrown",
+     "loom": null,
+     "filmed": "2026-12-03"
+    }
+   ],
    "probed": false
   },
   {
@@ -502,7 +683,13 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": [],
+   "links": [
+    {
+     "clip": "LGP-react-27-McpApps",
+     "loom": null,
+     "filmed": "2026-12-03"
+    }
+   ],
    "probed": false
   },
   {
@@ -534,7 +721,13 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": [],
+   "links": [
+    {
+     "clip": "LGP-react-45-SharedState",
+     "loom": null,
+     "filmed": "2026-12-03"
+    }
+   ],
    "probed": false
   },
   {
@@ -548,7 +741,13 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": [],
+   "links": [
+    {
+     "clip": "LGP-react-46-RenderAgentState",
+     "loom": null,
+     "filmed": "2026-12-03"
+    }
+   ],
    "probed": false
   },
   {
@@ -562,7 +761,13 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": [],
+   "links": [
+    {
+     "clip": "LGP-react-47-StateStreaming",
+     "loom": null,
+     "filmed": "2026-12-03"
+    }
+   ],
    "probed": false
   },
   {
@@ -576,7 +781,13 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": [],
+   "links": [
+    {
+     "clip": "LGP-react-48-AgentReadOnly",
+     "loom": null,
+     "filmed": "2026-12-03"
+    }
+   ],
    "probed": false
   },
   {
@@ -590,7 +801,13 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": [],
+   "links": [
+    {
+     "clip": "LGP-react-49-HumanInTheLoop",
+     "loom": null,
+     "filmed": "2026-12-03"
+    }
+   ],
    "probed": false
   },
   {
@@ -604,7 +821,13 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": [],
+   "links": [
+    {
+     "clip": "LGP-react-50-UseInterrupt",
+     "loom": null,
+     "filmed": "2026-12-03"
+    }
+   ],
    "probed": false
   },
   {
@@ -618,7 +841,13 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": [],
+   "links": [
+    {
+     "clip": "LGP-react-51-HeadlessInterrupts",
+     "loom": null,
+     "filmed": "2026-12-03"
+    }
+   ],
    "probed": false
   },
   {
@@ -632,7 +861,13 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": [],
+   "links": [
+    {
+     "clip": "LGP-react-52-GovernedActions",
+     "loom": null,
+     "filmed": "2026-12-03"
+    }
+   ],
    "probed": false
   },
   {
@@ -646,7 +881,13 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": [],
+   "links": [
+    {
+     "clip": "LGP-react-53-WebMCP",
+     "loom": null,
+     "filmed": "2026-12-03"
+    }
+   ],
    "probed": false
   },
   {
@@ -660,7 +901,18 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": [],
+   "links": [
+    {
+     "clip": "LGP-react-54-ReadablesCustomGraph",
+     "loom": null,
+     "filmed": "2026-12-03"
+    },
+    {
+     "clip": "LGP-react-55-ReadablesPrebuilt",
+     "loom": null,
+     "filmed": "2026-12-03"
+    }
+   ],
    "probed": false
   },
   {
@@ -694,7 +946,13 @@
    "notes": [
     "Note: the page has one useAgent snippet; its Demo/Code view is the Sub-agents demo, which is what gets filmed."
    ],
-   "links": [],
+   "links": [
+    {
+     "clip": "LGP-react-58-Subgraphs",
+     "loom": null,
+     "filmed": "2026-12-03"
+    }
+   ],
    "probed": false
   },
   {
@@ -708,7 +966,13 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": [],
+   "links": [
+    {
+     "clip": "LGP-react-56-Guardrails",
+     "loom": null,
+     "filmed": "2026-12-03"
+    }
+   ],
    "probed": false
   },
   {
@@ -722,7 +986,13 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": [],
+   "links": [
+    {
+     "clip": "LGP-react-57-SubAgents",
+     "loom": null,
+     "filmed": "2026-12-03"
+    }
+   ],
    "probed": false
   },
   {
@@ -738,7 +1008,13 @@
    "notes": [
     "Linked from custom-look-and-feel/headless-ui."
    ],
-   "links": [],
+   "links": [
+    {
+     "clip": "LGP-react-07-ProgrammaticControl",
+     "loom": null,
+     "filmed": "2026-12-03"
+    }
+   ],
    "probed": false
   },
   {
@@ -754,7 +1030,13 @@
    "notes": [
     "Linked from shared-state and configurable."
    ],
-   "links": [],
+   "links": [
+    {
+     "clip": "LGP-react-19-AgentConfig",
+     "loom": null,
+     "filmed": "2026-12-03"
+    }
+   ],
    "probed": false
   },
   {
@@ -765,13 +1047,16 @@
    "child": false,
    "docPath": "generative-ui/a2ui/styling",
    "reachable": "in-content",
-   "status": "✅",
-   "findings": [],
+   "status": "❌",
+   "findings": [
+    38
+   ],
    "notes": [
+    "Issue: The styled flight card renders without its data (no airports). Broke with CopilotKit 1.91.0 (✅ on 1.90.2; lockfile rerun not possible yet, the committed lockfile is out of sync).",
     "Linked from generative-ui/a2ui."
    ],
    "links": [],
-   "probed": false
+   "probed": true
   },
   {
    "id": "a2ui-advanced",
@@ -781,13 +1066,16 @@
    "child": false,
    "docPath": "generative-ui/a2ui/advanced",
    "reachable": "in-content",
-   "status": "✅",
-   "findings": [],
+   "status": "❌",
+   "findings": [
+    39
+   ],
    "notes": [
+    "Issue: No A2UI surface renders, and Book flight never reaches onAction. Broke with CopilotKit 1.91.0 (✅ on 1.90.2; lockfile rerun not possible yet, the committed lockfile is out of sync).",
     "Linked from generative-ui/a2ui/fixed-schema."
    ],
    "links": [],
-   "probed": false
+   "probed": true
   },
   {
    "id": "inspector",

@@ -25,6 +25,42 @@ Statuses in `assignment.json` marked `"probed": false` are not yet confirmed by 
 **#34** The generated UI streams in, but runs can end with the error "Runner connection dropped".
 - **Doc:** "Let agents generate fully interactive HTML/CSS/JS UIs that stream live into the chat."
 
+### [A2UI](https://docs.copilotkit.ai/langgraph-python/generative-ui/a2ui)
+
+**#35** No A2UI surface renders after the agent run. New break on 2026-12-03.
+- **Doc:** The agent's A2UI surface (the page's flight-card demo) renders in the chat.
+- **Result:** the agent run finishes but no A2UI surface appears in the chat. Fails in the filming take and in both probe runs; the doc did not change. Broke with CopilotKit 1.91.0 (✅ on 1.90.2; lockfile rerun not possible yet, the committed lockfile is out of sync).
+
+### [Dynamic Schema A2UI](https://docs.copilotkit.ai/langgraph-python/generative-ui/a2ui/dynamic-schema)
+
+**#36** No A2UI surface renders after the agent run. New break on 2026-12-03.
+- **Doc:** The agent generates the A2UI schema at runtime and the surface renders in the chat.
+- **Result:** the agent run finishes but no surface appears. Fails in the filming take and in both probe runs; the doc did not change. Broke with CopilotKit 1.91.0 (✅ on 1.90.2; lockfile rerun not possible yet, the committed lockfile is out of sync).
+
+### [Fixed Schema A2UI](https://docs.copilotkit.ai/langgraph-python/generative-ui/a2ui/fixed-schema)
+
+**#37** The flight card renders without its data (no airports). New break on 2026-12-03.
+- **Doc:** The fixed-schema flight card is filled from the agent's data model.
+- **Result:** the card shell renders ("Flight Details", "Book flight") but the bound data (SFO, JFK) is missing. Fails in the filming take and in both probe runs; the doc did not change. Broke with CopilotKit 1.91.0 (✅ on 1.90.2; lockfile rerun not possible yet, the committed lockfile is out of sync).
+
+### [A2UI Styling](https://docs.copilotkit.ai/langgraph-python/generative-ui/a2ui/styling)
+
+**#38** The styled flight card renders without its data (no airports). New break on 2026-12-03.
+- **Doc:** The styled flight card shows the agent's flight data.
+- **Result:** the card shell renders but the bound data (SFO, JFK) is missing. Fails in the filming take and in both probe runs; the doc did not change. Broke with CopilotKit 1.91.0 (✅ on 1.90.2; lockfile rerun not possible yet, the committed lockfile is out of sync).
+
+### [A2UI Advanced](https://docs.copilotkit.ai/langgraph-python/generative-ui/a2ui/advanced)
+
+**#39** No A2UI surface renders, and Book flight never reaches onAction. New break on 2026-12-03.
+- **Doc:** Progress updates stream into the surface, and actions are intercepted with onAction.
+- **Result:** no surface renders after the run; on the actions example, clicking Book flight never reaches the onAction handler. Fails in the filming take and in both probe runs; the doc did not change. Broke with CopilotKit 1.91.0 (✅ on 1.90.2; lockfile rerun not possible yet, the committed lockfile is out of sync).
+
+### [State and actions](https://docs.copilotkit.ai/langgraph-python/generative-ui/components/state-and-actions)
+
+**#40** Nothing renders: no renderer is registered for the render_ui tool. New break on 2026-12-03.
+- **Doc:** Components bound to state with actions render in the chat (shopUI / Cart).
+- **Result:** the agent calls render_ui and the browser console says no renderer is registered for it, so nothing renders. Fails in the filming take and in both probe runs; the doc did not change. Broke with CopilotKit 1.91.0 (✅ on 1.90.2; lockfile rerun not possible yet, the committed lockfile is out of sync).
+
 ## Minor notes
 
 - **#1** Quickstart (LangSmith tab, Python): the start step runs `npx @langchain/langgraph-cli dev --port 8123 --no-browser`, which prints "Launching Python server from @langchain/langgraph-cli is experimental. Please use the `langgraph-cli` package from PyPi instead."; the Python `langgraph-cli[inmem]` install is never named. The harness runs the Python CLI's `langgraph dev`.
