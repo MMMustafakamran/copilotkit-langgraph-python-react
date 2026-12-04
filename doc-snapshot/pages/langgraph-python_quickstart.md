@@ -1,10 +1,10 @@
 # Quickstart
 
-> Turn your LangGraph agent into an agent-native application in 10 minutes.
+> Turn your LangChain agent into an agent-native application in 10 minutes.
 
 ## Start with your coding agent [#start-with-your-coding-agent]
 
-Use this prompt to connect your LangGraph agent to CopilotKit and verify a working conversation. Your coding agent will follow this guide in your project, or you can work through the manual steps below.
+Use this prompt to connect your LangChain agent (built on LangGraph) to CopilotKit and verify a working conversation. Your coding agent will follow this guide in your project, or you can work through the manual steps below.
 
 <PageAgentPrompt />
 
@@ -15,7 +15,7 @@ Before you begin, you'll need the following:
 - An OpenAI API key
 - Node.js 20+
 - Your favorite package manager
-- (Optional) A LangSmith API key - only required if using an existing LangGraph agent
+- (Optional) A LangSmith API key - only required if using an existing LangChain agent
 
 ## Getting started [#getting-started]
 
@@ -33,7 +33,7 @@ Before you begin, you'll need the following:
     <Step>
         ### Choose your starting point [#choose-your-starting-point]
 
-        You can either start fresh with our starter template or integrate CopilotKit into your existing LangGraph agent.
+        You can either start fresh with our starter template or integrate CopilotKit into your existing LangChain agent.
 
         <TailoredContent
             className="step"
@@ -55,7 +55,7 @@ Before you begin, you'll need the following:
 
                 - **Project name**
                 - **CopilotKit Intelligence**: persistent threads and the inspector. Choose **Yes** to scaffold a project pre-wired for the platform (the CLI walks you through sign-up, or you can [create an account](https://dashboard.operations.copilotkit.ai/?utm_source=docs&utm_medium=cta&utm_campaign=intelligence&utm_content=docs_cli_prompt) first), or **No** for a standard LangGraph setup.
-                - **Framework**: pick **LangGraph (Python)** or **LangGraph (JavaScript)**.
+                - **Framework**: pick **LangChain (Python)** or **LangChain (JavaScript)**.
             </Step>
             <Step>
                 ### Install dependencies [#install-dependencies]
@@ -126,7 +126,7 @@ Before you begin, you'll need the following:
         <TailoredContentOption
             id="bring-your-own"
             title="Use an existing agent"
-            description="I already have a LangGraph agent and want to add CopilotKit."
+            description="I already have a LangChain agent and want to add CopilotKit."
         >
           <Step>
               ### Initialize your agent project [#initialize-your-agent-project]
@@ -438,7 +438,7 @@ Before you begin, you'll need the following:
           <Step>
               ### Setup Copilot Runtime [#setup-copilot-runtime]
 
-              Create an API route to connect CopilotKit to your LangGraph agent:
+              Create an API route to connect CopilotKit to your LangChain agent:
 
               ```sh
               mkdir -p "app/api/copilotkit/[[...slug]]" && touch "app/api/copilotkit/[[...slug]]/route.ts"
@@ -776,7 +776,7 @@ Before you begin, you'll need the following:
 
 ## Deploying to AWS? [#deploying-to-aws]
 
-If you're planning to deploy your LangGraph agent to AWS Bedrock AgentCore, see the [AgentCore deploy guide](/langgraph-python/deploy/agentcore).
+If you're planning to deploy your LangChain agent to AWS Bedrock AgentCore, see the [AgentCore deploy guide](/langgraph-python/deploy/agentcore).
 
 ## What's next? [#whats-next]
 

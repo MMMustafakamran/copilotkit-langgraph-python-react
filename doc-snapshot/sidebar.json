@@ -1,6 +1,6 @@
 {
  "root": "langgraph-python",
- "savedAt": "2026-11-30",
+ "savedAt": "2026-12-04",
  "pages": [
   {
    "url": "/langgraph-python/quickstart",
@@ -30,7 +30,7 @@
   {
    "url": "/langgraph-python/multi-agent/subagents",
    "name": "Sub-agents",
-   "group": "Agent capabilities > LangGraph (Python)"
+   "group": "Agent capabilities > LangChain (Python)"
   },
   {
    "url": "/langgraph-python/telemetry",
@@ -198,16 +198,6 @@
    "group": "Generative UI > Declarative"
   },
   {
-   "url": "/langgraph-python/generative-ui/mcp-apps",
-   "name": "MCP Apps",
-   "group": "Generative UI > Open-ended"
-  },
-  {
-   "url": "/langgraph-python/generative-ui/open-generative-ui",
-   "name": "Open Generative UI",
-   "group": "Generative UI > Open-ended"
-  },
-  {
    "url": "/langgraph-python/shared-state",
    "name": "Shared State",
    "group": "Interactivity > Shared state"
@@ -226,6 +216,16 @@
    "url": "/langgraph-python/shared-state/agent-readonly",
    "name": "Agent Read-Only Context",
    "group": "Interactivity > Shared state"
+  },
+  {
+   "url": "/langgraph-python/generative-ui/mcp-apps",
+   "name": "MCP Apps",
+   "group": "Generative UI > Open-ended"
+  },
+  {
+   "url": "/langgraph-python/generative-ui/open-generative-ui",
+   "name": "Open Generative UI",
+   "group": "Generative UI > Open-ended"
   },
   {
    "url": "/langgraph-python/human-in-the-loop",
@@ -279,7 +279,7 @@
   },
   {
    "url": "/langgraph-python/deploy-langsmith",
-   "name": "LangSmith Platform",
+   "name": "LangSmith Deployment",
    "group": "Agent capabilities > AG-UI Streams"
   },
   {

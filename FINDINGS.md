@@ -88,7 +88,7 @@ Statuses in `assignment.json` marked `"probed": false` are not yet confirmed by 
 - **#22** Render agent state in your app: `useAgent()` with no id and the provider default to the `default` agent; the quickstart registers `sample_agent` (`agent="sample_agent"` on the provider fixes it).
 - **#23** Pausing the Agent for Input / Headless Interrupts: `page.tsx` imports `./suggestions`, `../_shared/interrupt-fallback-slots` and `_components` that are never shown.
 - **#24** Governed Action Approval UI: no agent, provider or page is given; `deliver_email` is left to the reader.
-- **#25** WebMCP: `searchOrders` is called but never defined, and the quickstart's agent never binds frontend tools, so the tool is only called with a tool-aware agent (the Frontend Tools page's `CopilotKitMiddleware` agent).
+- **#25** WebMCP: `searchOrders` is called but never defined, and the quickstart's agent never binds frontend tools, so the tool is only called with a tool-aware agent (the Frontend Tools page's `CopilotKitMiddleware` agent). Since 2026-12-04 the "Keep one tool private" snippet (`DeleteOrder.tsx`) also calls an undefined `deleteOrder` and has no `"use client"`, and the `defaultWebMCPTools` `layout.tsx` snippet has no import.
 - **#26** Readables ("Custom graph"): `class AgentState(CopilotKitState):` has only a comment as its body (`IndentationError` as published) and no graph is built around `chat_node`.
 - **#27** Guardrails & DLP: `tools=[...]` raises `ValueError` as published; `screen_input`, `redact_sensitive`, `tool_call_allowed` are left to the reader.
 - **#28** Subgraphs: the page's only snippet is one `useAgent` call; its Demo/Code view shows the Sub-agents demo, not a subgraph example.

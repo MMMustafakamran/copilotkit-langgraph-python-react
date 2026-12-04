@@ -37,7 +37,7 @@ In React, publish the values with
 
 Authentication belongs in request headers, not graph state or forwarded
 properties (`forwardedProps`). The [Authentication guide](/langgraph-python/auth) covers both
-LangGraph Platform and self-hosted AG-UI endpoints. In both cases, validate the
+LangSmith Deployment and self-hosted AG-UI endpoints. In both cases, validate the
 current request before the graph runs and inject only a resolved user or tenant
 identifier.
 
