@@ -407,7 +407,13 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": [],
+   "links": [
+    {
+     "clip": "LGP-react-24-StateRendering",
+     "loom": null,
+     "filmed": "2026-12-04"
+    }
+   ],
    "probed": false
   },
   {
