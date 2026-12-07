@@ -12,7 +12,7 @@
   "langgraph": "1.2.25",
   "langgraph-cli": "0.4.45",
   "langchain": "1.5.2",
-  "langchain-openai": "1.8.6",
+  "langchain-openai": "1.8.7",
   "copilotkit": "0.1.97",
   "ag-ui-langgraph": "0.1.0"
  },

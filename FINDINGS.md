@@ -2,7 +2,7 @@
 
 Open doc defects for https://docs.copilotkit.ai/langgraph-python (React pages), found by following each page verbatim in this harness.
 
-Stack: `@copilotkit/react-core` 1.91.0, `@copilotkit/runtime` 1.91.0, `@ag-ui/client` 1.0.5 (the doc pins 1.0.2), Next.js 16.4.5, React 19.3.0 · `langgraph` 1.2.25, `langgraph-cli` 0.4.45 (`langgraph-api` 0.19.3), `langchain` 1.5.2, `langchain-openai` 1.8.6, `copilotkit` 0.1.97, `ag-ui-langgraph` 0.1.0, `deepagents` 0.7.44 · Node 26.7.0, npm 11, Python 3.13 (uv) · Microsoft Windows 11 Pro · docs snapshot 2026-12-04. CI installs npm `latest` CopilotKit / AG-UI each run (`VERSIONS.md`).
+Stack: `@copilotkit/react-core` 1.91.0, `@copilotkit/runtime` 1.91.0, `@ag-ui/client` 1.0.5 (the doc pins 1.0.2), Next.js 16.4.5, React 19.3.0 · `langgraph` 1.2.25, `langgraph-cli` 0.4.45 (`langgraph-api` 0.19.3), `langchain` 1.5.2, `langchain-openai` 1.8.7, `copilotkit` 0.1.97, `ag-ui-langgraph` 0.1.0, `deepagents` 0.7.46 · Node 26.7.0, npm 11, Python 3.13 (uv) · Microsoft Windows 11 Pro · docs snapshot 2026-12-07. CI installs npm `latest` CopilotKit / AG-UI each run (`VERSIONS.md`).
 
 ## Dev blockers
 
