@@ -525,7 +525,13 @@
    "notes": [
     "Now working since 2026-12-04 (CopilotKit 1.91.0): the theme is applied; probe passed twice (CI runs 47286798154, 47290036690). Finding #33 closed."
    ],
-   "links": [],
+   "links": [
+    {
+     "clip": "LGP-react-35-ComponentsTheming",
+     "loom": null,
+     "filmed": "2026-12-07"
+    }
+   ],
    "probed": false
   },
   {
