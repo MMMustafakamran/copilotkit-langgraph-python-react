@@ -2,7 +2,7 @@
 
 Open doc defects for https://docs.copilotkit.ai/langgraph-python (React pages), found by following each page verbatim in this harness.
 
-Stack: `@copilotkit/react-core` 1.91.0, `@copilotkit/runtime` 1.91.0, `@ag-ui/client` 1.0.5 (the doc pins 1.0.2), Next.js 16.4.5, React 19.3.0 · `langgraph` 1.2.25, `langgraph-cli` 0.4.45 (`langgraph-api` 0.19.3), `langchain` 1.5.2, `langchain-openai` 1.8.7, `copilotkit` 0.1.97, `ag-ui-langgraph` 0.1.0, `deepagents` 0.7.46 · Node 26.7.0, npm 11, Python 3.13 (uv) · Microsoft Windows 11 Pro · docs snapshot 2026-12-07. CI installs npm `latest` CopilotKit / AG-UI each run (`VERSIONS.md`).
+Stack: `@copilotkit/react-core` 1.91.0, `@copilotkit/runtime` 1.91.0, `@ag-ui/client` 1.0.5 (the doc pins 1.0.2), Next.js 16.4.5, React 19.3.0 · `langgraph` 1.2.25, `langgraph-cli` 0.4.45 (`langgraph-api` 0.19.3), `langchain` 1.5.2, `langchain-openai` 1.8.7, `copilotkit` 0.1.97, `ag-ui-langgraph` 0.1.0, `deepagents` 0.7.46 · Node 26.7.0, npm 11, Python 3.13 (uv) · Microsoft Windows 11 Pro · docs snapshot 2026-12-10. CI installs npm `latest` CopilotKit / AG-UI each run (`VERSIONS.md`).
 
 ## Dev blockers
 
@@ -82,7 +82,7 @@ Statuses in `assignment.json` marked `"probed": false` are not yet confirmed by 
 - **#22** Render agent state in your app: `useAgent()` with no id and the provider default to the `default` agent; the quickstart registers `sample_agent` (`agent="sample_agent"` on the provider fixes it).
 - **#23** Pausing the Agent for Input / Headless Interrupts: `page.tsx` imports `./suggestions`, `../_shared/interrupt-fallback-slots` and `_components` that are never shown.
 - **#24** Governed Action Approval UI: no agent, provider or page is given; `deliver_email` is left to the reader.
-- **#25** WebMCP: `searchOrders` is called but never defined, and the quickstart's agent never binds frontend tools, so the tool is only called with a tool-aware agent (the Frontend Tools page's `CopilotKitMiddleware` agent). Since 2026-12-04 the "Keep one tool private" snippet (`DeleteOrder.tsx`) also calls an undefined `deleteOrder` and has no `"use client"`, and the `defaultWebMCPTools` `layout.tsx` snippet has no import.
+- **#25** WebMCP: `searchOrders` is called but never defined, and the quickstart's agent never binds frontend tools, so the tool is only called with a tool-aware agent (the Frontend Tools page's `CopilotKitMiddleware` agent). The `webmcp: false` snippet also calls an undefined `deleteOrder`, and the `defaultWebMCPTools` `layout.tsx` snippet has no import.
 - **#26** Readables ("Custom graph"): `class AgentState(CopilotKitState):` has only a comment as its body (`IndentationError` as published) and no graph is built around `chat_node`.
 - **#27** Guardrails & DLP: `tools=[...]` raises `ValueError` as published; `screen_input`, `redact_sensitive`, `tool_call_allowed` are left to the reader.
 - **#28** Subgraphs: the page's only snippet is one `useAgent` call; its Demo/Code view shows the Sub-agents demo, not a subgraph example.

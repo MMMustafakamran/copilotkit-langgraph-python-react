@@ -1,4 +1,5 @@
-"use client"; // ADDED: the doc's DeleteOrder.tsx calls a hook but has no "use client" (OrderSearch.tsx on the same page has it)
+// ADDED: "use client", the imports and the component around it. Since 2026-12-10 the doc shows only the useFrontendTool call.
+"use client";
 import { useFrontendTool } from "@copilotkit/react-core/v2";
 import { z } from "zod";
 
@@ -7,10 +8,7 @@ export function DeleteOrder() {
     name: "deleteOrder",
     description: "Delete one of the signed-in user's orders",
     parameters: z.object({ orderId: z.string() }),
-    handler: async ({ orderId }) => {
-      await deleteOrder(orderId);
-      return "Deleted";
-    },
+    handler: async ({ orderId }) => deleteOrder(orderId),
     webmcp: false,
   });
 

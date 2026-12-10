@@ -1,6 +1,6 @@
 {
  "root": "langgraph-python",
- "savedAt": "2026-12-04",
+ "savedAt": "2026-12-10",
  "pages": {
   "/langgraph-python/telemetry": [],
   "/langgraph-python/build-with-agents": [],
@@ -300,6 +300,7 @@
    "/langgraph-python/frontend-tools",
    "/langgraph-python/generative-ui/components",
    "/langgraph-python/headless-threads",
+   "/langgraph-python/intelligence/learned-skills",
    "/langgraph-python/intelligence/overview",
    "/langgraph-python/intelligence/quickstart",
    "/langgraph-python/learning",

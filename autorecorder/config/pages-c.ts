@@ -75,7 +75,7 @@ export const PAGES_C = [
   {
     id: 'webmcp', name: 'Interactivity - WebMCP', videoName: 'WebMCP',
     docPath: 'webmcp', route: 'webmcp',
-    ideFile: 'frontend/app/webmcp/OrderSearch.tsx', startLine: 1, endLine: 35,
+    ideFile: 'frontend/app/webmcp/OrderSearch.tsx', startLine: 1, endLine: 31,
     extraTabs: [{ filePath: 'frontend/app/webmcp/page.tsx', startLine: 1, endLine: 22 }],
     prompt: 'Which of my orders are shipped?',
   },
