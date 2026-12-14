@@ -2,7 +2,7 @@
 
 Open doc defects for https://docs.copilotkit.ai/langgraph-python (React pages), found by following each page verbatim in this harness.
 
-Stack: `@copilotkit/react-core` 1.92.0, `@copilotkit/runtime` 1.92.0, `@ag-ui/client` 1.0.5 (the doc pins 1.0.2), Next.js 16.4.5, React 19.3.0 · `langgraph` 1.3.1, `langgraph-cli` 0.5.0 (`langgraph-api` 0.19.3), `langchain` 1.5.3, `langchain-openai` 1.8.8, `copilotkit` 0.1.97, `ag-ui-langgraph` 0.1.0, `deepagents` 0.7.48 · Node 26.7.0, npm 11, Python 3.13 (uv) · Microsoft Windows 11 Pro · docs snapshot 2026-12-10. CI installs npm `latest` CopilotKit / AG-UI each run (`VERSIONS.md`).
+Stack: `@copilotkit/react-core` 1.92.0, `@copilotkit/runtime` 1.92.0, `@ag-ui/client` 1.0.5, Next.js 16.4.5, React 19.3.0 · `langgraph` 1.3.1, `langgraph-cli` 0.5.0 (`langgraph-api` 0.19.3), `langchain` 1.5.3, `langchain-openai` 1.8.8, `copilotkit` 0.1.97, `ag-ui-langgraph` 0.1.0, `deepagents` 0.7.48 · Node 26.7.0, npm 11, Python 3.13 (uv) · Microsoft Windows 11 Pro · docs snapshot 2026-12-14. CI installs npm `latest` CopilotKit / AG-UI each run (`VERSIONS.md`).
 
 ## Dev blockers
 
@@ -89,5 +89,4 @@ Statuses in `assignment.json` marked `"probed": false` are not yet confirmed by 
 
 ## Build-only
 
-- **#30** Quickstart: "Version `1.0.2` matches the one `@copilotkit/runtime` uses" is stale; the runtime uses `@ag-ui/client` 1.0.5, so `HttpAgent` / `LangGraphAgent` fail `tsc` against `AbstractAgent` (`_threadId` missing) in every runtime route.
 - **#31** A2UI pages: `@copilotkit/a2ui-renderer` is typed against zod 3 while the doc's `npm install ... zod` installs zod 4 (`tsc` errors in the catalog definitions).

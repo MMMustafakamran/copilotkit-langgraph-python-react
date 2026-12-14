@@ -62,6 +62,10 @@ What each `drift.mjs --sync` took into the snapshot (newest first).
 
 ## 2026-12-04 (quickstart, webmcp, agent-app-context, configurable, generative-ui/a2ui, generative-ui/a2ui/dynamic-schema, generative-ui/components, generative-ui/components/markdown-mode, generative-ui/components/transports, generative-ui/open-generative-ui, guardrails, headless-threads, human-in-the-loop/governed-actions, multimodal-attachments, prebuilt-components/copilot-threads-drawer, shared-state/agent-readonly, shared-state/streaming)
 
+## 2026-12-14 (quickstart)
+
+- quickstart: HIGH code, install (+2 / -2)
+
 ## 2026-12-10 (human-in-the-loop/headless, webmcp, inspector)
 
 - webmcp: HIGH code, structure (+113 / -127)
